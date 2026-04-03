@@ -1,0 +1,13 @@
+C:\CSharp\Prac_Brach\bin\Debug\Prac_Brach.exe.config
+C:\CSharp\Prac_Brach\bin\Debug\Prac_Brach.exe
+C:\CSharp\Prac_Brach\bin\Debug\Prac_Brach.pdb
+C:\CSharp\Prac_Brach\obj\Debug\Prac_Brach.csproj.AssemblyReference.cache
+C:\CSharp\Prac_Brach\obj\Debug\Prac_Brach.Form1.resources
+C:\CSharp\Prac_Brach\obj\Debug\Prac_Brach.Properties.Resources.resources
+C:\CSharp\Prac_Brach\obj\Debug\Prac_Brach.csproj.GenerateResource.cache
+C:\CSharp\Prac_Brach\obj\Debug\Prac_Brach.csproj.CoreCompileInputs.cache
+C:\CSharp\Prac_Brach\obj\Debug\Prac_Brach.exe
+C:\CSharp\Prac_Brach\obj\Debug\Prac_Brach.pdb
+C:\CSharp\Prac_Brach\obj\Debug\Prac_Brach.exe.config
+C:\CSharp\Prac_Brach\obj\Debug\Prac_Brach.Form2.resources
+C:\CSharp\Prac_Brach\obj\Debug\Prac_Brach.Form3.resources
